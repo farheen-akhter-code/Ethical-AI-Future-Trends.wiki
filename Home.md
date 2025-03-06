@@ -49,9 +49,10 @@ We will now check for **gender bias** in a dataset using Python.
 ### 🚀 Step 1: Open Google Colab
 1. Go to [Google Colab](https://colab.research.google.com/).
 2. Click on + New Notebook to create a new notebook.
-
+---
 ### 💾 Step 2: Import Libraries and Load Dataset
 📌 **Before running the code, read this explanation:** [ChatGPT explanation for the code](https://chatgpt.com/share/example-code-link)
+
 ```python
 import pandas as pd
 
@@ -63,8 +64,10 @@ df = pd.read_csv(url, names=column_names, sep=',\s', engine='python')
 # Show first 5 rows
 df.head()
 ```
+
 ▶ Click Run (▶) to load and view the dataset.
 
+---
 ### 🧠 Step 3: Check Gender Distribution
 ```python
 
@@ -73,9 +76,12 @@ gender_distribution = df['sex'].value_counts()
 print(gender_distribution)
 
 ```
-▶ Click Run (▶) to load and view the dataset.
 
-📊 Step 4: Visualize Income Bias by Gender
+▶ Click Run (▶) to load and view the dataset.
+---
+
+### 📊 Step 4: Visualize Income Bias by Gender
+
 ```python
 import matplotlib.pyplot as plt
 
@@ -89,6 +95,7 @@ plt.ylabel('Proportion')
 plt.show()
 
 ```
+
 ▶ Click Run (▶) to display the chart.
 ---
 ## 🔧 4. How Can We Make AI Ethical?
