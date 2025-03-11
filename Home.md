@@ -128,7 +128,7 @@ Now, AI should **treat males and females fairly!** 🎉
 
 ---
 
-## 🔍 3. How Does AI Become Unfair?**  
+## 🔍 3. How Does AI Become Unfair? 
 
 AI **learns from data**, and if the data is **biased**, AI will also be **biased**!  
 
@@ -160,7 +160,7 @@ AI **won't replace humans**, but **it will change jobs**. We must **train AI fai
 
 ---
 
-## 🎯 5. Wrap-Up & Next Steps**  
+## 🎯 5. Wrap-Up & Next Steps
 
 You now understand:  
 
