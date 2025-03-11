@@ -170,12 +170,12 @@ You now understand:
 
 ✅ AI will **not replace humans**, but **help us** do tasks better.  
 
-📌 **Next Steps:**  
+📌 **Next Steps**  
 
 - 🎥 Watch a documentary on **AI Ethics**.  
 - 💡 **Think about AI in your life** – is it **fair**?  
 
-📚 Additional AI Resources:
+📚 **Additional AI Resources**
 
 - [AI Ethics by MIT](https://aiethics.mit.edu/) – Learn about fairness, accountability, and transparency in AI.
 
