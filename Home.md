@@ -174,6 +174,20 @@ You now understand:
 🎥 Watch a documentary on **AI Ethics**.  
 💡 **Think about AI in your life** – is it **fair**?  
 
+📚 Additional AI Resources:
+
+[AI Ethics by MIT](https://aiethics.mit.edu/) – Learn about fairness, accountability, and transparency in AI.
+
+Google AI: Responsible AI – Google's approach to building fair and ethical AI.
+
+[AI Now Institute](https://ainowinstitute.org/) – Research on the social impacts of AI.
+
+The Alan Turing Institute – AI Ethics – Research and policy on responsible AI.
+
+[Harvard’s AI Ethics & Governance](https://aiethicsinitiative.org/) – AI's role in society and how we can make it fairer.
+
+[AI For Everyone – Free Course by Andrew Ng](https://www.coursera.org/learn/ai-for-everyone) – Learn AI basics without coding.
+
 🚀 Keep exploring AI and **stay curious!**  
 
 🎉 **That’s how we build Ethical AI for the Future!** 🚀
