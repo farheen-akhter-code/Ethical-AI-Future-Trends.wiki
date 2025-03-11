@@ -46,7 +46,9 @@ Now, the AI **unfairly rejects female applicants** because it learned from biase
 
 ### 📌 **Step 2: Create a Biased AI Model**  
 
-Now, let’s **train an AI model** and **see how bias affects its decisions**.  
+Now, let’s **train an AI model** and **see how bias affects its decisions**. 
+ 
+[ChatGPT Code Conversation](https://chatgpt.com/share/67cfae07-0420-8008-a914-44279572f647)
 
 ```python
 import pandas as pd
@@ -64,6 +66,8 @@ Notice that **all males were hired**, and **all females were rejected**—the da
 ---
 
 ### 📌 **Step 3: Train the Biased AI Model**  
+
+[ChatGPT Code Conversation](https://chatgpt.com/share/67cfae6e-69e0-8008-8714-9dfb0317e581)
 
 ```python
 from sklearn.tree import DecisionTreeClassifier
@@ -94,7 +98,10 @@ The AI **continues to reject females** because it learned from **biased data**.
 ---
 
 ### 📌 **Step 4: Fix the AI Bias**  
+
 Now, let’s **train AI with fair data** by **balancing the dataset**.  
+
+[ChatGPT Code Conversation](https://chatgpt.com/share/67cfaeec-a898-8008-9844-43f62aa835bf)
 
 ```python
 # Create a fair dataset (equal male & female hiring)
@@ -156,8 +163,11 @@ AI **won't replace humans**, but **it will change jobs**. We must **train AI fai
 ## 🎯 5. Wrap-Up & Next Steps**  
 
 You now understand:  
-✅ AI **learns from past data**, so it can **inherit bias**.  
+
+✅ AI **learns from past data**, so it can **inherit bias**. 
+ 
 ✅ **Bad data → Bad AI** ❌, **Good data → Fair AI** ✅.  
+
 ✅ AI will **not replace humans**, but **help us** do tasks better.  
 
 📌 **Next Steps:**  
