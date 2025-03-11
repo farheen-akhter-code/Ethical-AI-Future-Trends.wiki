@@ -17,7 +17,7 @@ This workshop will help you understand:
 By the end of this session, you'll know how to **detect bias in AI**, **make AI more ethical**, and **understand the future of AI**! 🚀  
 
 ---
-## 🖼️ 1. Understanding Ethical AI**  
+## 🖼️ 1. Understanding Ethical AI 
 
 **Ethical AI** means AI that is **fair, transparent, and does not harm people**. It should treat everyone equally and not **make unfair decisions based on gender, race, or background**.  
 
@@ -34,7 +34,7 @@ Now, the AI **unfairly rejects female applicants** because it learned from biase
 
 ---
 
-## 📚 2. Hands-on Experiment - Detecting AI Bias in Hiring**  
+## 📚 2. Hands-on Experiment - Detecting AI Bias in Hiring
 
 ### 🚀 **Step 1: Open [Google Colab](https://colab.research.google.com/)** 
  
@@ -141,7 +141,7 @@ AI **learns from data**, and if the data is **biased**, AI will also be **biased
 
 ---
 
-## 🚀 4: Future of AI - Good or Bad?**  
+## 🚀 4: Future of AI - Good or Bad?
 
 AI is **getting better every day**, but will it **replace humans**?  
 
