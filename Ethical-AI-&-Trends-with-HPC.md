@@ -170,9 +170,10 @@ print("Fairness Evaluation Results:", fairness_results)
 
 ## 📚 Additional Resources
 
-🔹 [[NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework)](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework)  
+🔹 [NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework)  
 
-🔹 [[Microsoft Learn - Ethical AI Training](https://learn.microsoft.com/en-us/training/paths/ethical-ai/)](https://learn.microsoft.com/en-us/training/paths/ethical-ai/)
-🔹 [[Google AI Ethics & Responsible AI](https://ai.google/responsibility/)](https://ai.google/responsibility/)
+🔹 [Microsoft Learn - Ethical AI Training](https://learn.microsoft.com/en-us/training/paths/ethical-ai/)
+
+🔹 [Google AI Ethics & Responsible AI](https://ai.google/responsibility/)](https://ai.google/responsibility/)
 
 🚀 Keep learning and see you at the next workshop! 🎉
