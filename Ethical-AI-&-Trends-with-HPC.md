@@ -48,32 +48,78 @@
 
 ## 🔍 **2. Hands-on: Loading a Large-Scale Dataset on HPC**
 
-### 🚀 Step 1: Access the HPC Portal
+We will use CSUSB’s High-Performance Computing (HPC) system to run our AI code. Follow these steps to access JupyterHub on HPC.
 
-1. Open your browser and go to [CSUSB HPC Nautilus Portal](https://csusb-hpc.nrp-nautilus.io/hub/spawn).
+🚀 Step 1: Log In to HPC with CI Logon 🔐
 
-2. Log in using your **CSUSB credentials**.
+Let’s get you authenticated! Here’s how:
 
-### 🎯 Step 2: Select GPU & Image
+1️⃣ Go to the CI Logon Portal
+
+Open [CI Logon](https://csusb-hpc.nrp-nautilus.io/) in your browser.
+
+Click Sign in with CILogon
+
+2️⃣ Select Your Identity Provider & Log In
+
+Choose "California State University, San Bernardino" 🎓 from the dropdown.
+Check "Remember this selection" to save time next login. ✅
+Click Log On to proceed. 🚀
+
+🖥️ Step 2: Launch Your JupyterHub Server
+
+Now that you’re logged in, let’s start Jupyter on HPC!
+
+1️⃣ Go to Server Options
+
+Once inside JupyterHub, you’ll see a server configuration page.
+
+Select GPU & Image
 
 Once logged in:
-
 1. Under **GPU Type**, select **RTX A5000**.
 2. Choose **2 GPU cores**.
 3. In the **Image selection**, pick **Stack PyTorch 2**.
 
-### ❓ Why Use 2 GPU Cores and RTX A5000?
+Click the big orange Start button to launch your Jupyter environment! 🎉
+Stopping Your Server: When finished, go to File > Hub Control Panel > Stop Server to properly exit.
 
+### ❓ Why Use 2 GPU Cores and RTX A5000?
 We are working with **huge datasets** that require powerful GPUs for efficient computation. 
+2️⃣ Start Your Server! 🚀
+
+🏃‍♀️ Step 3: Get to Work in JupyterHub
+
+Your HPC Jupyter environment is ready—let’s start coding!
+
+1️⃣ Check Out the Launcher Page
+
+You’ll see several options like:
+
+Notebook: Start a Jupyter Notebook (e.g., Python 3 🐍).
+Console: Open a Python console for quick commands 📟.
+Other: Access Terminal, Text File, Markdown File, or Help 📚.
+
+2️⃣ Open a Notebook or File
+
+Click Notebook → Python 3 (ipykernel) to start coding! ✍️
+
+You can also browse and open existing files. 📂
+
+3️⃣ Run Your Code & Save Your Work
+
+Type your Python code and press Shift + Enter to run.
+
+Save often to keep your work safe! 💾 
+
+
+### 📂 Step 3: Load **LAION-5B**, a Massive Multimodal Dataset
 
 ### 📸 **LAION-5B**
 
 - A massive dataset with **5 billion** image-text pairs.
 - Used for training **vision-language models** like CLIP.
 - Demands **high memory and computational power** for data processing.
-
-### 📂 Step 3: Load **LAION-5B**, a Massive Multimodal Dataset
-
 [ChatGpt Code Conversation](https://chatgpt.com/share/67d0f69c-9ea4-8008-a364-369b7482bfe5)
 
 ```python
