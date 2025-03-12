@@ -52,6 +52,9 @@
 
 
 ### 📂 Step 2: Load **LAION-5B**, a Massive Multimodal Dataset
+
+[ChatGpt Code Conversation](https://chatgpt.com/share/67d0f69c-9ea4-8008-a364-369b7482bfe5)
+
 ```python
 import torch
 import torchvision
@@ -79,6 +82,8 @@ print(f"Dataset Loaded: LAION-5B with {len(train_dataset)} images")
 ## 🏗️ **3. Building and Training a Deep Learning Model for Ethical AI**
 
 ### 🚀 Step 3: Define a Bias-Aware Vision Transformer (ViT) Model
+[ChatGpt Code Conversation](https://chatgpt.com/share/67d0f70d-4094-8008-ad17-05fd13098bfa)
+
 ```python
 from transformers import ViTForImageClassification, ViTFeatureExtractor
 import torch.nn as nn
@@ -91,6 +96,8 @@ print("Bias-aware Vision Transformer Model Loaded!")
 ```
 
 ### 🚀 Step 4: Train the Model with Ethical AI Constraints
+
+[ChatGpt Code Conversation](https://chatgpt.com/share/67d0f769-7ae8-8008-bf2e-f4f503958eb3)
 
 ```python
 import torch.optim as optim
@@ -119,6 +126,8 @@ print("Training Complete!")
 ## 🏆 **4. Evaluating Model Fairness & Bias Mitigation**
 
 ### 🚀 Step 5: Evaluate Model Performance Across Demographics
+
+[ChatGpt Code Conversation](https://chatgpt.com/share/67d0f7c4-2848-8008-8608-dd4caa2f222e)
 
 ```python
 import numpy as np
