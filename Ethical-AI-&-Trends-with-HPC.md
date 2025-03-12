@@ -220,7 +220,7 @@ print("Fairness Evaluation Results:", fairness_results)
 
 ---
 
-## 🎉 **Wrap-Up & Next Steps**
+## 🎉 5. **Wrap-Up & Next Steps**
 
 🎯 Congratulations! You’ve just built and trained an **Ethical AI Model** using **HPC**! 🚀
 
@@ -232,24 +232,11 @@ print("Fairness Evaluation Results:", fairness_results)
  
 ✅ Evaluated **bias and fairness** across demographic groups 📊  
 
----
+🚀 **Next Workshop**: Experiment with alternative multimodal datasets like OpenAI CLIP datasets.
 
-## 📌 Next Steps
+### **🔗 Additional AI Resources** 📚
 
-🔹 **Try different datasets** 📂 – Experiment with alternative multimodal datasets like OpenAI CLIP datasets.
-
-🔹 **Fine-tune ethical constraints** 🏗️ – Implement more bias-mitigation techniques.
-
-🔹 **Tune hyperparameters for better fairness metrics** ⚙️ – Optimize accuracy while improving fairness.
-
----
-
-## 📚 Additional Resources
-
-🔹 [NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework)  
-
-🔹 [Microsoft Learn - Ethical AI Training](https://learn.microsoft.com/en-us/training/paths/ethical-ai/)
-
-🔹 [Google AI Ethics & Responsible AI](https://ai.google/responsibility/)
+- [Responsible AI by Microsoft](https://learn.microsoft.com/en-us/training/modules/embrace-responsible-ai-principles-practices/)
+- [Secure AI services by Microsoft](https://learn.microsoft.com/en-us/training/modules/secure-ai-services/)
 
 🚀 Keep learning and see you at the next workshop! 🎉
