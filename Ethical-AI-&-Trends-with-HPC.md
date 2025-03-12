@@ -104,12 +104,13 @@ Your HPC Jupyter environment is ready—let’s start coding!
 - Type your Python code and press Shift + Enter to run.
 - Save often to keep your work safe! 💾
 
-### ❓ Why Use 2 GPU Cores and RTX A5000?
+❓ **Why Use 2 GPU Cores and RTX A5000?**
+
 We are working with **huge datasets** that require powerful GPUs for efficient computation. 
 
 ### 📂 Step 3: Load **LAION-5B**, a Massive Multimodal Dataset
 
-### 📸 **LAION-5B**
+📸 **LAION-5B**
 
 - A massive dataset with **5 billion** image-text pairs.
 - Used for training **vision-language models** like CLIP.
