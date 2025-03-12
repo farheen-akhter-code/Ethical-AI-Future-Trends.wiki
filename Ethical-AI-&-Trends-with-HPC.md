@@ -174,6 +174,6 @@ print("Fairness Evaluation Results:", fairness_results)
 
 🔹 [Microsoft Learn - Ethical AI Training](https://learn.microsoft.com/en-us/training/paths/ethical-ai/)
 
-🔹 [Google AI Ethics & Responsible AI](https://ai.google/responsibility/)](https://ai.google/responsibility/)
+🔹 [Google AI Ethics & Responsible AI](https://ai.google/responsibility/)
 
 🚀 Keep learning and see you at the next workshop! 🎉
