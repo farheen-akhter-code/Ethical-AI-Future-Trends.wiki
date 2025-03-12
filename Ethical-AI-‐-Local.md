@@ -22,12 +22,12 @@ By the end of this session, you'll know how to **detect bias in AI**, **make AI 
 **Ethical AI** means AI that is **fair, transparent, and does not harm people**. It should treat everyone equally and not **make unfair decisions based on gender, race, or background**.  
 
 ### 🔍 **Example: AI in Hiring 👨‍💼👩‍💼**  
-A company uses **AI** to **screen job applications**. But the AI was trained on **past hiring data**, where the company mostly hired men.  
-
-Now, the AI **unfairly rejects female applicants** because it learned from biased data.  
+- A company uses **AI** to **screen job applications**. But the AI was trained on **past hiring data**, where the company mostly hired men.  
+- Now, the AI **unfairly rejects female applicants** because it learned from biased data.  
 
 ❌ **Problem:** The AI is **unethical** because it reinforces discrimination.  
-✅ **Solution:**  
+✅ **Solution:** 
+
 - Train the AI with **diverse** data, including men and women applicants.  
 - Make AI **explain** why it rejects someone.  
 - Have **humans** double-check AI decisions.  
@@ -60,7 +60,8 @@ data = {'Gender': ['Male', 'Male', 'Male', 'Male', 'Female', 'Female'],
 df = pd.DataFrame(data)
 print(df)
 ```
-▶ **Run this code** and check the dataset.  
+:one: Click Run :arrow_forward: and check the output!
+ 
 Notice that **all males were hired**, and **all females were rejected**—the dataset is **biased**!  
 
 ---
@@ -92,7 +93,8 @@ for i, gender in enumerate(['Male', 'Female']):
     print(f"AI Prediction for {gender}: {'Hired' if predictions[i] == 1 else 'Rejected'}")
 ```
 
-▶ **Run this code** and see the results!  
+:one: Click Run :arrow_forward: and see the results! 
+ 
 The AI **continues to reject females** because it learned from **biased data**.  
 
 ---
@@ -123,7 +125,8 @@ for i, gender in enumerate(['Male', 'Female']):
     print(f"AI Prediction for {gender} (Fair AI): {'Hired' if fair_predictions[i] == 1 else 'Rejected'}")
 ```
 
-▶ **Run this code again.**  
+:one: Click Run :arrow_forward: again
+
 Now, AI should **treat males and females fairly!** 🎉  
 
 ---
@@ -170,16 +173,12 @@ You now understand:
 
 ✅ AI will **not replace humans**, but **help us** do tasks better.  
 
-📌 **Next Steps**  
+📌 **Next Workshop**: 🎥 Watch a documentary on **AI Ethics**.  
+ 
+🔗 **Additional AI Resources** 📚
 
-- 🎥 Watch a documentary on **AI Ethics**.  
-- 💡 **Think about AI in your life** – is it **fair**?  
-
-📚 **Additional AI Resources**
-
-- [Microsoft Responsible AI Learning](https://learn.microsoft.com/en-us/training/modules/responsible-ai-studio/)
-
-- [Microsoft AI Skill Navigator](https://aiskillsnavigator.microsoft.com/en-us) 
+- [Responsible AI by Microsoft](https://learn.microsoft.com/en-us/training/modules/embrace-responsible-ai-principles-practices/)
+- [Secure AI services by Microsoft](https://learn.microsoft.com/en-us/training/modules/secure-ai-services/)
 
 🚀 Keep exploring AI and **stay curious!**  
 
