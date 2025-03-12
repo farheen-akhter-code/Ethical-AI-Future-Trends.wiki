@@ -177,9 +177,9 @@ You now understand:
 
 📚 **Additional AI Resources**
 
-- [AI Ethics by MIT](https://aiethics.mit.edu/) – Learn about fairness, accountability, and transparency in AI.
+- [Microsoft Responsible AI Learning](https://learn.microsoft.com/en-us/training/modules/responsible-ai-studio/)
 
-- [Harvard’s AI Ethics & Governance](https://aiethicsinitiative.org/) – AI's role in society and how we can make it fairer.
+- [Microsoft AI Skill Navigator](https://aiskillsnavigator.microsoft.com/en-us) 
 
 🚀 Keep exploring AI and **stay curious!**  
 
