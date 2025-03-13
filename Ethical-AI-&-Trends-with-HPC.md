@@ -116,7 +116,7 @@ We are working with **huge datasets** that require powerful GPUs for efficient c
 - Used for training **vision-language models** like CLIP.
 - Demands **high memory and computational power** for data processing.
 
-[ChatGpt Code Conversation](https://chatgpt.com/share/67d0f69c-9ea4-8008-a364-369b7482bfe5)
+[ChatGpt explanation for the code](https://chatgpt.com/share/67d32091-ab88-8008-8f6d-e022ed28c630)
 
 ```python
 import torch
@@ -145,7 +145,8 @@ print(f"Dataset Loaded: LAION-5B with {len(train_dataset)} images")
 ## 🏗️ **3. Building and Training a Deep Learning Model for Ethical AI**
 
 ### 🚀 Step 3: Define a Bias-Aware Vision Transformer (ViT) Model
-[ChatGpt Code Conversation](https://chatgpt.com/share/67d0f70d-4094-8008-ad17-05fd13098bfa)
+
+[ChatGpt Code Conversation](https://chatgpt.com/share/67d320de-a97c-8008-8699-cb158b0c191c)
 
 ```python
 from transformers import ViTForImageClassification, ViTFeatureExtractor
@@ -160,7 +161,7 @@ print("Bias-aware Vision Transformer Model Loaded!")
 
 ### 🚀 Step 4: Train the Model with Ethical AI Constraints
 
-[ChatGpt Code Conversation](https://chatgpt.com/share/67d0f769-7ae8-8008-bf2e-f4f503958eb3)
+[ChatGpt Code Conversation](https://chatgpt.com/share/67d3210a-0f70-8008-9557-cccb6f04276a)
 
 ```python
 import torch.optim as optim
@@ -190,7 +191,7 @@ print("Training Complete!")
 
 ### 🚀 Step 5: Evaluate Model Performance Across Demographics
 
-[ChatGpt Code Conversation](https://chatgpt.com/share/67d0f7c4-2848-8008-8608-dd4caa2f222e)
+[ChatGpt Code Conversation](https://chatgpt.com/share/67d3213c-6f40-8008-8452-6177d208a5a4)
 
 ```python
 import numpy as np
@@ -233,6 +234,5 @@ print("Fairness Evaluation Results:", fairness_results)
 ### **🔗 Additional AI Resources** 📚
 
 - [Responsible AI by Microsoft](https://learn.microsoft.com/en-us/training/modules/embrace-responsible-ai-principles-practices/)
-- [Secure AI services by Microsoft](https://learn.microsoft.com/en-us/training/modules/secure-ai-services/)
 
 🚀 Keep learning and see you at the next workshop! 🎉
