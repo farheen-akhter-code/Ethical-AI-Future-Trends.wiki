@@ -48,7 +48,7 @@ By the end of this session, you'll know how to **detect bias in AI**, **make AI 
 
 Now, let’s **train an AI model** and **see how bias affects its decisions**. 
  
-[ChatGPT Code Conversation](https://chatgpt.com/share/67cfae07-0420-8008-a914-44279572f647)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67d31f37-7644-8008-905c-8cd700608189)
 
 ```python
 import pandas as pd
@@ -68,7 +68,7 @@ Notice that **all males were hired**, and **all females were rejected**—the da
 
 ### 📌 **Step 3: Train the Biased AI Model**  
 
-[ChatGPT Code Conversation](https://chatgpt.com/share/67cfae6e-69e0-8008-8714-9dfb0317e581)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67d31f5a-6238-8008-99db-10aa00f80011)
 
 ```python
 from sklearn.tree import DecisionTreeClassifier
@@ -103,7 +103,7 @@ The AI **continues to reject females** because it learned from **biased data**.
 
 Now, let’s **train AI with fair data** by **balancing the dataset**.  
 
-[ChatGPT Code Conversation](https://chatgpt.com/share/67cfaeec-a898-8008-9844-43f62aa835bf)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67d31f71-a3b0-8008-90d9-ec15fae52e3a)
 
 ```python
 # Create a fair dataset (equal male & female hiring)
@@ -178,7 +178,6 @@ You now understand:
 🔗 **Additional AI Resources** 📚
 
 - [Responsible AI by Microsoft](https://learn.microsoft.com/en-us/training/modules/embrace-responsible-ai-principles-practices/)
-- [Secure AI services by Microsoft](https://learn.microsoft.com/en-us/training/modules/secure-ai-services/)
 
 🚀 Keep exploring AI and **stay curious!**  
 
